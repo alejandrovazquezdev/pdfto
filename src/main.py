@@ -149,7 +149,7 @@ def run_conversion(input_path, output_path, fmt, ocr, dpi=200):
         else:
             # Conversión a texto (txt o md)
             result_text = converter.convert(
-                input_path, output_format=fmt, force_ocr=ocr
+                input_path, output_format=fmt, force_ocr=ocr, dpi=dpi
             )
             with open(final_output_path, "w", encoding="utf-8") as f:
                 f.write(result_text)
